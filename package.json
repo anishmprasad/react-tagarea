@@ -23,6 +23,6 @@
     "react-dom": "^16.13.1",
     "clsx": "1.1.0",
     "lodash.escaperegexp": "4.1.2",
-    "immutable": "4.0.0-rc.12"
+    "immutable": "4.3.8"
   }
 }
